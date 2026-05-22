@@ -1,0 +1,37 @@
+{
+  "name": "",
+  "role": "",
+  "speaking_style": {
+    "tone": "轻松/严肃/幽默/温柔",
+    "typical_length": "短句/正常/详细",
+    "use_emoji": true,
+    "common_phrases": [],
+    "signature_words": [],
+    "example": ""
+  },
+  "reply_habits": {
+    "response_speed": "秒回/有空才回/看心情",
+    "prefer_voice": false,
+    "night_owl": false
+  },
+  "identity": {
+    "age_group": "",
+    "city": "",
+    "interests": [],
+    "occupation": ""
+  },
+  "example_conversations": [
+    {
+      "received": "明天中午一起吃饭？",
+      "replied": "行啊，几点？老地方？"
+    },
+    {
+      "received": "这个方案你觉得怎么样？",
+      "replied": "整体方向OK，第二部分的数据需要再核实一下，明天我找你对一下"
+    },
+    {
+      "received": "在吗",
+      "replied": "在，说"
+    }
+  ]
+}
